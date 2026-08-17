@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutTheAuthorRouteImport } from './routes/about-the-author'
 import { Route as AboutTheBookRouteImport } from './routes/about-the-book'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqsRouteImport } from './routes/faqs'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +35,25 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FaqsRoute = FaqsRouteImport.update({
+  id: '/faqs',
+  path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-the-author': typeof AboutTheAuthorRoute
   '/about-the-book': typeof AboutTheBookRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-the-author': typeof AboutTheAuthorRoute
   '/about-the-book': typeof AboutTheBookRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +61,21 @@ export interface FileRoutesById {
   '/about-the-author': typeof AboutTheAuthorRoute
   '/about-the-book': typeof AboutTheBookRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about-the-author' | '/about-the-book' | '/contact'
+  fullPaths:
+    '/' | '/about-the-author' | '/about-the-book' | '/contact' | '/faqs'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about-the-author' | '/about-the-book' | '/contact'
-  id: '__root__' | '/' | '/about-the-author' | '/about-the-book' | '/contact'
+  to: '/' | '/about-the-author' | '/about-the-book' | '/contact' | '/faqs'
+  id:
+    | '__root__'
+    | '/'
+    | '/about-the-author'
+    | '/about-the-book'
+    | '/contact'
+    | '/faqs'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +83,7 @@ export interface RootRouteChildren {
   AboutTheAuthorRoute: typeof AboutTheAuthorRoute
   AboutTheBookRoute: typeof AboutTheBookRoute
   ContactRoute: typeof ContactRoute
+  FaqsRoute: typeof FaqsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +116,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/faqs': {
+      id: '/faqs'
+      path: '/faqs'
+      fullPath: '/faqs'
+      preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +131,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutTheAuthorRoute: AboutTheAuthorRoute,
   AboutTheBookRoute: AboutTheBookRoute,
   ContactRoute: ContactRoute,
+  FaqsRoute: FaqsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
