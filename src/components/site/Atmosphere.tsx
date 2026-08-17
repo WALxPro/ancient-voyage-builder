@@ -14,10 +14,10 @@ export function CompassRose({ className = "" }: { className?: string }) {
           return (
             <line
               key={i}
-              x1={100 + Math.cos(a) * r1}
-              y1={100 + Math.sin(a) * r1}
-              x2={100 + Math.cos(a) * 92}
-              y2={100 + Math.sin(a) * 92}
+              x1={Math.round(({100 + Math.cos(a) * r1) * 1000) / 1000}
+              y1={Math.round(({100 + Math.sin(a) * r1) * 1000) / 1000}
+              x2={Math.round(({100 + Math.cos(a) * 92) * 1000) / 1000}
+              y2={Math.round(({100 + Math.sin(a) * 92) * 1000) / 1000}
               opacity={i % 4 === 0 ? 0.8 : 0.35}
             />
           );
@@ -68,7 +68,7 @@ export function DustMotes({ count = 26 }: { count?: number }) {
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       {Array.from({ length: n }).map((_, i) => {
         const size = 1 + ((i * 7) % 4);
-        const left = ((i * 37) % 100) + Math.random() * 0.001;
+        const left = (i * 37) % 100;
         const top = (i * 53) % 100;
         return (
           <motion.span
