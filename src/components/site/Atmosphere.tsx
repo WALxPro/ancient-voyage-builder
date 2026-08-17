@@ -11,13 +11,14 @@ export function CompassRose({ className = "" }: { className?: string }) {
         {Array.from({ length: 32 }).map((_, i) => {
           const a = (i * Math.PI * 2) / 32;
           const r1 = i % 4 === 0 ? 66 : 80;
+          const r = (v: number) => Math.round(v * 100) / 100;
           return (
             <line
               key={i}
-              x1={Math.round(({100 + Math.cos(a) * r1) * 1000) / 1000}
-              y1={Math.round(({100 + Math.sin(a) * r1) * 1000) / 1000}
-              x2={Math.round(({100 + Math.cos(a) * 92) * 1000) / 1000}
-              y2={Math.round(({100 + Math.sin(a) * 92) * 1000) / 1000}
+              x1={r(100 + Math.cos(a) * r1)}
+              y1={r(100 + Math.sin(a) * r1)}
+              x2={r(100 + Math.cos(a) * 92)}
+              y2={r(100 + Math.sin(a) * 92)}
               opacity={i % 4 === 0 ? 0.8 : 0.35}
             />
           );
