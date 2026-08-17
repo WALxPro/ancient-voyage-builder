@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutTheAuthorRouteImport } from './routes/about-the-author'
+import { Route as AboutTheBookRouteImport } from './routes/about-the-book'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +23,40 @@ const AboutTheAuthorRoute = AboutTheAuthorRouteImport.update({
   path: '/about-the-author',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutTheBookRoute = AboutTheBookRouteImport.update({
+  id: '/about-the-book',
+  path: '/about-the-book',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-the-author': typeof AboutTheAuthorRoute
+  '/about-the-book': typeof AboutTheBookRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-the-author': typeof AboutTheAuthorRoute
+  '/about-the-book': typeof AboutTheBookRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about-the-author': typeof AboutTheAuthorRoute
+  '/about-the-book': typeof AboutTheBookRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about-the-author'
+  fullPaths: '/' | '/about-the-author' | '/about-the-book'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about-the-author'
-  id: '__root__' | '/' | '/about-the-author'
+  to: '/' | '/about-the-author' | '/about-the-book'
+  id: '__root__' | '/' | '/about-the-author' | '/about-the-book'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutTheAuthorRoute: typeof AboutTheAuthorRoute
+  AboutTheBookRoute: typeof AboutTheBookRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutTheAuthorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about-the-book': {
+      id: '/about-the-book'
+      path: '/about-the-book'
+      fullPath: '/about-the-book'
+      preLoaderRoute: typeof AboutTheBookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutTheAuthorRoute: AboutTheAuthorRoute,
+  AboutTheBookRoute: AboutTheBookRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
