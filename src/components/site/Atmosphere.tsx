@@ -64,7 +64,10 @@ export function CurrentLines({ className = "", opacity = 0.3 }: { className?: st
 
 export function DustMotes({ count = 26 }: { count?: number }) {
   const isMobile = useIsMobile();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const n = isMobile ? Math.round(count / 3) : count;
+  if (!mounted) return null;
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       {Array.from({ length: n }).map((_, i) => {
