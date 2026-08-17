@@ -77,23 +77,36 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
-      { property: "og:type", content: "website" },
+      { title: "Deliverance: The Pᵉlêyṭâh Principle — David Leroy Goble" },
+      {
+        name: "description",
+        content:
+          "The official site for Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble — Hebrew traces in Native American language and the ships of Tarshish.",
+      },
+      { name: "author", content: "David Leroy Goble" },
+      { property: "og:title", content: "Deliverance: The Pᵉlêyṭâh Principle" },
+      {
+        property: "og:description",
+        content: "Hebrew words, ancient sea currents, and a voyage to the isles afar off.",
+      },
+      { property: "og:type", content: "book" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..600&family=Manrope:wght@300..700&display=swap",
+      },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
+
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
