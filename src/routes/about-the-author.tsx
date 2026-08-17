@@ -69,8 +69,8 @@ function AboutAuthorPage() {
           </Reveal>
 
           <StaggerGroup className="space-y-5">
-            {paragraphs.map((p) => (
-              <StaggerItem key={p.slice(0, 24)}>
+            {paragraphs.map((p, i) => (
+              <StaggerItem key={i}>
                 <p className="text-base leading-relaxed text-muted-foreground">{p}</p>
               </StaggerItem>
             ))}
