@@ -43,7 +43,7 @@ export function VoyageMap() {
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,transparent_30%,var(--background)_92%)]" />
           </div>
           <CompassRose className="pointer-events-none absolute right-6 top-6 h-24 w-24 text-gold/50 md:h-32 md:w-32" />
-          <svg viewBox="0 0 800 440" className="w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
+          <svg viewBox="0 0 800 440" className="relative w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
             {/* current bands */}
             {[0, 1, 2, 3, 4].map((i) => (
               <ellipse
