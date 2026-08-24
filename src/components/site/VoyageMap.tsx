@@ -2,7 +2,6 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Section, SectionTitle } from "./PageShell";
 import { CompassRose } from "./Atmosphere";
-import oceanCurrentMap from "@/assets/ocean-current-map.png.asset.json";
 
 const STAGES = [
   { label: "Tyre", note: "Year 0 — the fleet sails" },
@@ -17,21 +16,11 @@ export function VoyageMap() {
   const draw = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <Section className="relative overflow-hidden">
+    <Section className="overflow-hidden">
       <SectionTitle eyebrow="The Voyage" title="Havilah — The Great Circle Oceanic Gyre" />
       <div ref={ref} className="relative mx-auto max-w-5xl">
         <div className="parchment-grain relative overflow-hidden rounded-sm border border-gold/30 bg-gradient-to-br from-sepia/25 via-card/60 to-background p-4 md:p-8">
-          <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: `url(${oceanCurrentMap.url})` }}
-            aria-hidden="true"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-br from-background/85 via-card/78 to-ink/90"
-            aria-hidden="true"
-          />
-
-          <CompassRose className="pointer-events-none absolute right-6 top-6 z-10 h-24 w-24 text-gold/50 md:h-32 md:w-32" />
+          <CompassRose className="pointer-events-none absolute right-6 top-6 h-24 w-24 text-gold/50 md:h-32 md:w-32" />
           <svg viewBox="0 0 800 440" className="w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
             {/* current bands */}
             {[0, 1, 2, 3, 4].map((i) => (
