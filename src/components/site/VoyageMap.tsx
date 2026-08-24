@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Section, SectionTitle } from "./PageShell";
 import { CompassRose } from "./Atmosphere";
+import currentMap from "@/assets/atlantic-currents.jpg.asset.json";
 
 const STAGES = [
   { label: "Tyre", note: "Year 0 — the fleet sails" },
@@ -14,14 +15,35 @@ export function VoyageMap() {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.35"] });
   const draw = useTransform(scrollYProgress, [0, 1], [0, 1]);
+  const mapY = useTransform(scrollYProgress, [0, 1], ["-4%", "4%"]);
+  const mapScale = useTransform(scrollYProgress, [0, 1], [1.12, 1.02]);
 
   return (
     <Section className="overflow-hidden">
       <SectionTitle eyebrow="The Voyage" title="Havilah — The Great Circle Oceanic Gyre" />
       <div ref={ref} className="relative mx-auto max-w-5xl">
         <div className="parchment-grain relative overflow-hidden rounded-sm border border-gold/30 bg-gradient-to-br from-sepia/25 via-card/60 to-background p-4 md:p-8">
+          {/* antique current chart backdrop */}
+          <div
+            className="pointer-events-none absolute inset-0 overflow-hidden"
+            style={{
+              maskImage: "radial-gradient(120% 100% at 50% 50%, black 35%, transparent 82%)",
+              WebkitMaskImage: "radial-gradient(120% 100% at 50% 50%, black 35%, transparent 82%)",
+            }}
+            aria-hidden="true"
+          >
+            <motion.img
+              src={currentMap.url}
+              alt=""
+              loading="lazy"
+              style={{ y: mapY, scale: mapScale }}
+              className="h-full w-full object-cover opacity-[0.22] mix-blend-luminosity [filter:sepia(1)_saturate(1.6)_hue-rotate(-12deg)_contrast(1.05)]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-background/70 via-background/25 to-background/85" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,transparent_30%,var(--background)_92%)]" />
+          </div>
           <CompassRose className="pointer-events-none absolute right-6 top-6 h-24 w-24 text-gold/50 md:h-32 md:w-32" />
-          <svg viewBox="0 0 800 440" className="w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
+          <svg viewBox="0 0 800 440" className="relative w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
             {/* current bands */}
             {[0, 1, 2, 3, 4].map((i) => (
               <ellipse
