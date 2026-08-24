@@ -77,11 +77,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Deliverance: The Pᵉlêyṭâh Principle — David Leroy Goble" },
+      { title: "Deliverance: The Pᵉlêyṭâh Principle  David Leroy Goble" },
       {
         name: "description",
         content:
-          "The official site for Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble — Hebrew traces in Native American language and the ships of Tarshish.",
+          "The official site for Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble  Hebrew traces in Native American language and the ships of Tarshish.",
       },
       { name: "author", content: "David Leroy Goble" },
       { property: "og:title", content: "Deliverance: The Pᵉlêyṭâh Principle" },

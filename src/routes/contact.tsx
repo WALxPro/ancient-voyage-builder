@@ -9,13 +9,13 @@ import { DustMotes } from "@/components/site/Atmosphere";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Deliverance by David Leroy Goble" },
+      { title: "Contact  Deliverance by David Leroy Goble" },
       {
         name: "description",
         content:
-          "Get in touch with author David Leroy Goble about Deliverance: The Pᵉlêyṭâh Principle — interviews, speaking, research questions and reader mail.",
+          "Get in touch with author David Leroy Goble about Deliverance: The Pᵉlêyṭâh Principle  interviews, speaking, research questions and reader mail.",
       },
-      { property: "og:title", content: "Contact — Deliverance by David Leroy Goble" },
+      { property: "og:title", content: "Contact  Deliverance by David Leroy Goble" },
       {
         property: "og:description",
         content: "Reach the author of Deliverance: The Pᵉlêyṭâh Principle.",
@@ -148,7 +148,7 @@ function ContactPage() {
                 <Clock className="text-gold" size={22} />
                 <h3 className="mt-3 text-lg uppercase tracking-[0.1em] text-parchment">Response Time</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Placeholder — most messages are answered within three to five days. Research questions with
+                  Placeholder  most messages are answered within three to five days. Research questions with
                   citations attached tend to get the longest replies.
                 </p>
               </div>

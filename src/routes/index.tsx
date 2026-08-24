@@ -12,19 +12,19 @@ import { ReviewsCarousel } from "@/components/site/ReviewsCarousel";
 import { NewsletterForm } from "@/components/site/NewsletterForm";
 import { CompassRose, CurrentLines, DustMotes } from "@/components/site/Atmosphere";
 import { BOOK } from "@/lib/site-data";
-import author from "@/assets/author.jpg.asset.json";
-import frontCover from "@/assets/front-cover.jpg.asset.json";
+import author from "@/assets/author.jpg";
+import frontCover from "@/assets/front-cover.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Deliverance: The Pᵉlêyṭâh Principle — David Leroy Goble" },
+      { title: "Deliverance: The Pᵉlêyṭâh Principle  David Leroy Goble" },
       {
         name: "description",
         content:
           "Hebrew words hidden in Native American speech and the ships of Tarshish on the Great Circle Oceanic Gyre. Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble.",
       },
-      { property: "og:title", content: "Deliverance: The Pᵉlêyṭâh Principle — David Leroy Goble" },
+      { property: "og:title", content: "Deliverance: The Pᵉlêyṭâh Principle  David Leroy Goble" },
       {
         property: "og:description",
         content:
@@ -105,7 +105,7 @@ function Hero() {
               {BOOK.hebrew}
             </p>
             <p className="mt-2 font-display text-xs uppercase tracking-[0.22em] text-gold">
-              {BOOK.translit} — {BOOK.gloss}
+              {BOOK.translit}  {BOOK.gloss}
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{BOOK.blurb}</p>
           </motion.div>
@@ -129,7 +129,7 @@ function Hero() {
         >
           <div className="absolute -inset-10 rounded-full bg-gold/10 blur-3xl" />
           <img
-            src={frontCover.url}
+            src={frontCover}
             alt="Cover of Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble"
             className="relative mx-auto w-[320px] rounded-sm shadow-[var(--shadow-deep)] lg:w-[380px]"
           />
@@ -153,7 +153,7 @@ function BookTeaser() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Hebrew words appear diffused throughout Native American place names and speech — most densely
+              Hebrew words appear diffused throughout Native American place names and speech  most densely
               in the Siouan, Lakota and Dakota tongues. Deliverance follows that thread back to the ships of
               Tarshish and a three-year westward voyage along the currents of Havilah.
             </p>
@@ -187,7 +187,7 @@ function AuthorTeaser() {
             />
             <div className="absolute -inset-8 rounded-full bg-gold/10 blur-3xl" />
             <img
-              src={author.url}
+              src={author}
               alt="Author David Leroy Goble"
               className="relative w-full rounded-sm object-cover shadow-[var(--shadow-deep)]"
               loading="lazy"
@@ -202,7 +202,7 @@ function AuthorTeaser() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Placeholder intro — client to supply final copy. A lifelong student of ancient languages and
+              Placeholder intro  client to supply final copy. A lifelong student of ancient languages and
               older charts, David Leroy Goble spent years tracing a single unlikely correspondence between
               Hebrew and Siouan speech until it became a map.
             </p>
@@ -227,7 +227,7 @@ function FinalCta() {
         <SectionTitle eyebrow="Set Sail" title="Join the Voyage" />
         <Reveal>
           <p className="text-base leading-relaxed text-muted-foreground">
-            Dispatches from the research, new word findings, and news on the next volume. No noise — just the
+            Dispatches from the research, new word findings, and news on the next volume. No noise  just the
             log.
           </p>
         </Reveal>

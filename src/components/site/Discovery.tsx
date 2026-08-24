@@ -10,7 +10,7 @@ export function Discovery() {
       <SectionTitle eyebrow="The Discovery" title="One Word, Two Worlds" />
       <p className="mx-auto mb-14 max-w-2xl text-center text-sm leading-relaxed text-muted-foreground">
         Hover or tap a card to watch a Hebrew root cross the ocean and surface again in Lakota and Dakota
-        speech. Placeholder comparisons — the book documents each one in full.
+        speech. Placeholder comparisons  the book documents each one in full.
       </p>
 
       <StaggerGroup className="grid gap-6 sm:grid-cols-2">
@@ -46,7 +46,7 @@ function WordCard({ pair }: { pair: (typeof WORD_PAIRS)[number] }) {
             {pair.hebrew}
           </p>
           <p className="mt-4 font-display text-sm uppercase tracking-[0.24em] text-gold">{pair.translit}</p>
-          <p className="mt-1 text-sm text-muted-foreground">Hebrew — {pair.meaning}</p>
+          <p className="mt-1 text-sm text-muted-foreground">Hebrew  {pair.meaning}</p>
           <p className="absolute bottom-4 text-[10px] uppercase tracking-[0.3em] text-muted-foreground/60">
             Reveal
           </p>

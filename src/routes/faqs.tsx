@@ -10,13 +10,13 @@ import { FAQS } from "@/lib/site-data";
 export const Route = createFileRoute("/faqs")({
   head: () => ({
     meta: [
-      { title: "FAQs — Deliverance: The Pᵉlêyṭâh Principle" },
+      { title: "FAQs  Deliverance: The Pᵉlêyṭâh Principle" },
       {
         name: "description",
         content:
           "Answers about Deliverance by David Leroy Goble: the Pᵉlêyṭâh Principle, sources, formats, where to buy, and author appearances.",
       },
-      { property: "og:title", content: "FAQs — Deliverance: The Pᵉlêyṭâh Principle" },
+      { property: "og:title", content: "FAQs  Deliverance: The Pᵉlêyṭâh Principle" },
       { property: "og:description", content: "Common questions about the book and where to buy it." },
     ],
   }),
@@ -31,7 +31,7 @@ function FaqPage() {
       <PageHero
         eyebrow="Questions"
         title="FAQs"
-        tagline="Placeholder question set — client to confirm the final list."
+        tagline="Placeholder question set  client to confirm the final list."
       />
 
       <Section>

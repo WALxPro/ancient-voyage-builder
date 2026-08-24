@@ -2,13 +2,13 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Section, SectionTitle } from "./PageShell";
 import { CompassRose } from "./Atmosphere";
-import currentMap from "@/assets/atlantic-currents.jpg.asset.json";
-
+// import currentMap from "@/assets/atlantic-currents.jpg.asset.json";
+import currentMap from "@/assets/map.jpeg";
 const STAGES = [
-  { label: "Tyre", note: "Year 0 — the fleet sails" },
-  { label: "The Canary Current", note: "Year 1 — carried south and west" },
-  { label: "The Isles Afar Off", note: "Year 2 — landfall and trade" },
-  { label: "Return on the Drift", note: "Year 3 — home on the northern gyre" },
+  { label: "Tyre", note: "Year 0  the fleet sails" },
+  { label: "The Canary Current", note: "Year 1  carried south and west" },
+  { label: "The Isles Afar Off", note: "Year 2  landfall and trade" },
+  { label: "Return on the Drift", note: "Year 3  home on the northern gyre" },
 ];
 
 export function VoyageMap() {
@@ -16,11 +16,10 @@ export function VoyageMap() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.35"] });
   const draw = useTransform(scrollYProgress, [0, 1], [0, 1]);
   const mapY = useTransform(scrollYProgress, [0, 1], ["-4%", "4%"]);
-  const mapScale = useTransform(scrollYProgress, [0, 1], [1.12, 1.02]);
-
+const mapScale = useTransform(scrollYProgress, [0, 1], [1, 1]);
   return (
     <Section className="overflow-hidden">
-      <SectionTitle eyebrow="The Voyage" title="Havilah — The Great Circle Oceanic Gyre" />
+      <SectionTitle eyebrow="The Voyage" title="Havilah  The Great Circle Oceanic Gyre" />
       <div ref={ref} className="relative mx-auto max-w-5xl">
         <div className="parchment-grain relative overflow-hidden rounded-sm border border-gold/30 bg-gradient-to-br from-sepia/25 via-card/60 to-background p-4 md:p-8">
           {/* antique current chart backdrop */}
@@ -32,16 +31,15 @@ export function VoyageMap() {
             }}
             aria-hidden="true"
           >
-            <motion.img
-              src={currentMap.url}
-              alt=""
-              loading="lazy"
-              style={{ y: mapY, scale: mapScale }}
-              className="h-full w-full object-cover opacity-[0.22] mix-blend-luminosity [filter:sepia(1)_saturate(1.6)_hue-rotate(-12deg)_contrast(1.05)]"
-            />
-            <div className="absolute inset-0 bg-gradient-to-br from-background/70 via-background/25 to-background/85" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,transparent_30%,var(--background)_92%)]" />
-          </div>
+<motion.img 
+  src={currentMap}
+  alt=""
+  loading="lazy"
+  style={{ y: mapY, scale: 0.85 }}
+  className="h-full w-full object-cover object-center opacity-[0.58] mix-blend-luminosity [filter:sepia(0.65)_saturate(1.2)_contrast(1)]"
+/>
+<div className="absolute inset-0 bg-gradient-to-br from-background/35 via-background/10 to-background/45" />
+<div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,transparent_45%,var(--background)_95%)]" />          </div>
           <CompassRose className="pointer-events-none absolute right-6 top-6 h-24 w-24 text-gold/50 md:h-32 md:w-32" />
           <svg viewBox="0 0 800 440" className="relative w-full" role="img" aria-label="Animated map of the three-year gyre voyage">
             {/* current bands */}
@@ -58,19 +56,27 @@ export function VoyageMap() {
                 strokeWidth="1"
               />
             ))}
-            <text
-              x="400"
-              y="216"
-              textAnchor="middle"
-              className="font-display"
-              fill="var(--parchment)"
-              fontSize="20"
-            >
-              Havilah
-            </text>
-            <text x="400" y="238" textAnchor="middle" fill="var(--muted-foreground)" fontSize="11">
-              The Great Circle Oceanic Gyre
-            </text>
+<text 
+  x="400"
+  y="330"
+  textAnchor="middle"
+  className="font-display"
+  fill="#F5E6C8"
+  fontSize="20"
+  fontWeight="600"
+>
+  Havilah
+</text>
+        <text 
+  x="400"
+  y="345"
+  textAnchor="middle"
+  fill="#D8C7A5"
+  fillOpacity="0.85"
+  fontSize="11"
+>
+  The Great Circle Oceanic Gyre
+</text>
 
             {/* the route */}
             <motion.ellipse

@@ -5,18 +5,18 @@ import { BuyButton } from "@/components/site/BuyButton";
 import { ReviewsCarousel } from "@/components/site/ReviewsCarousel";
 import { BOOK, RETAILERS } from "@/lib/site-data";
 import { Compass, Languages, Ship, ScrollText, Waves, BookOpen } from "lucide-react";
-import cover from "@/assets/front-cover.jpg.asset.json";
+import cover from "@/assets/front-cover.jpg";
 
 export const Route = createFileRoute("/about-the-book")({
   head: () => ({
     meta: [
-      { title: "About the Book — Deliverance: The Pᵉlêyṭâh Principle" },
+      { title: "About the Book  Deliverance: The Pᵉlêyṭâh Principle" },
       {
         name: "description",
         content:
-          "Synopsis, themes and retailer links for Deliverance: The Pᵉlêyṭâh Principle — Hebrew traces in Siouan language and the ships of Tarshish on the Great Circle Oceanic Gyre.",
+          "Synopsis, themes and retailer links for Deliverance: The Pᵉlêyṭâh Principle  Hebrew traces in Siouan language and the ships of Tarshish on the Great Circle Oceanic Gyre.",
       },
-      { property: "og:title", content: "About the Book — Deliverance: The Pᵉlêyṭâh Principle" },
+      { property: "og:title", content: "About the Book  Deliverance: The Pᵉlêyṭâh Principle" },
       {
         property: "og:description",
         content: "The premise, themes and evidence behind Deliverance by David Leroy Goble.",
@@ -27,12 +27,12 @@ export const Route = createFileRoute("/about-the-book")({
 });
 
 const themes = [
-  { Icon: Languages, title: "Linguistic Diffusion", body: "Placeholder — how Hebrew roots surface in Siouan, Lakota and Dakota vocabulary and place names." },
-  { Icon: Ship, title: "Ships of Tarshish", body: "Placeholder — the Phoenician long-haul fleet, its cargo, crews and three-year voyage cycle." },
-  { Icon: Waves, title: "The Oceanic Gyre", body: "Placeholder — Havilah as a circuit of currents rather than a fixed shore, and what that makes possible." },
-  { Icon: ScrollText, title: "Biblical Cross-References", body: "Placeholder — Ezekiel, Isaiah and the lament for Tyre read alongside the geographic record." },
-  { Icon: Compass, title: "Navigation & Charts", body: "Placeholder — how ancient mariners could hold a westward course and return home again." },
-  { Icon: BookOpen, title: "The Remnant", body: "Placeholder — pᵉlêyṭâh, the escaped remnant, and what a scattered people carries with them." },
+  { Icon: Languages, title: "Linguistic Diffusion", body: "Placeholder  how Hebrew roots surface in Siouan, Lakota and Dakota vocabulary and place names." },
+  { Icon: Ship, title: "Ships of Tarshish", body: "Placeholder  the Phoenician long-haul fleet, its cargo, crews and three-year voyage cycle." },
+  { Icon: Waves, title: "The Oceanic Gyre", body: "Placeholder  Havilah as a circuit of currents rather than a fixed shore, and what that makes possible." },
+  { Icon: ScrollText, title: "Biblical Cross-References", body: "Placeholder  Ezekiel, Isaiah and the lament for Tyre read alongside the geographic record." },
+  { Icon: Compass, title: "Navigation & Charts", body: "Placeholder  how ancient mariners could hold a westward course and return home again." },
+  { Icon: BookOpen, title: "The Remnant", body: "Placeholder  pᵉlêyṭâh, the escaped remnant, and what a scattered people carries with them." },
 ];
 
 function AboutBookPage() {
@@ -41,7 +41,7 @@ function AboutBookPage() {
       <PageHero eyebrow="The Book" title="Deliverance" tagline={BOOK.subtitle}>
         <Reveal className="mt-12" delay={0.2}>
           <img
-            src={cover.url}
+            src={cover}
             alt="Front cover of Deliverance: The Pᵉlêyṭâh Principle"
             className="mx-auto w-[240px] rounded-sm shadow-[var(--shadow-deep)] md:w-[320px]"
           />
@@ -55,9 +55,9 @@ function AboutBookPage() {
               <SectionTitle eyebrow="Synopsis" title="What This Book Argues" />
             </StaggerItem>
             {[
-              "Placeholder synopsis — client to supply final book description. Deliverance follows a single stubborn observation: that Hebrew words appear diffused throughout Native American place names and speech, most densely in the Siouan family.",
-              "Placeholder synopsis — from that observation the book builds a navigational model. The ships of Tarshish, sailing the currents of Havilah — the Great Circle Oceanic Gyre — could make a three-year round trip westward to the isles afar off and return with the trade winds.",
-              "Placeholder synopsis — the result is part lexicon, part sea chart, part lament: an argument that a remnant escaped, sailed, landed, and left its language behind in the names of rivers and hills.",
+              "Placeholder synopsis  client to supply final book description. Deliverance follows a single stubborn observation: that Hebrew words appear diffused throughout Native American place names and speech, most densely in the Siouan family.",
+              "Placeholder synopsis  from that observation the book builds a navigational model. The ships of Tarshish, sailing the currents of Havilah  the Great Circle Oceanic Gyre  could make a three-year round trip westward to the isles afar off and return with the trade winds.",
+              "Placeholder synopsis  the result is part lexicon, part sea chart, part lament: an argument that a remnant escaped, sailed, landed, and left its language behind in the names of rivers and hills.",
             ].map((p, i) => (
               <StaggerItem key={i}>
                 <p className="text-base leading-relaxed text-muted-foreground">{p}</p>

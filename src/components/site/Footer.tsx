@@ -22,7 +22,7 @@ export function Footer() {
         <div>
           <h3 className="font-display text-xl uppercase tracking-[0.2em] text-gold-foil">Deliverance</h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            The Pᵉlêyṭâh Principle — a linguistic voyage across the Great Circle Oceanic Gyre by David Leroy Goble.
+            The Pᵉlêyṭâh Principle  a linguistic voyage across the Great Circle Oceanic Gyre by David Leroy Goble.
           </p>
           <p className="mt-4 font-script text-lg text-parchment/80" dir="rtl">
             עַל־צֹר קִינָה

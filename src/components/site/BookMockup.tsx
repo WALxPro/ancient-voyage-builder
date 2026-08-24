@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import frontCover from "@/assets/front-cover.jpg.asset.json";
+import frontCover from "@/assets/front-cover.jpg";
 
 export function BookMockup({ className = "" }: { className?: string }) {
   return (
@@ -16,7 +16,7 @@ export function BookMockup({ className = "" }: { className?: string }) {
         style={{ transformStyle: "preserve-3d", animation: "float-book 7s ease-in-out infinite" }}
       >
         <img
-          src={frontCover.url}
+          src={frontCover}
           alt="Front cover of Deliverance: The Pᵉlêyṭâh Principle by David Leroy Goble"
           className="w-full rounded-[2px] shadow-[var(--shadow-deep)]"
         />
