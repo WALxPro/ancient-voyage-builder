@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Section, SectionTitle } from "./PageShell";
 import { CompassRose } from "./Atmosphere";
+import oceanCurrentMap from "@/assets/ocean-current-map.png.asset.json";
 
 const STAGES = [
   { label: "Tyre", note: "Year 0 — the fleet sails" },
@@ -16,7 +17,17 @@ export function VoyageMap() {
   const draw = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <Section className="overflow-hidden">
+    <Section className="relative overflow-hidden">
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${oceanCurrentMap.url})` }}
+        aria-hidden="true"
+      />
+      <div
+        className="absolute inset-0 bg-gradient-to-br from-background/88 via-background/80 to-ink/90"
+        aria-hidden="true"
+      />
+
       <SectionTitle eyebrow="The Voyage" title="Havilah — The Great Circle Oceanic Gyre" />
       <div ref={ref} className="relative mx-auto max-w-5xl">
         <div className="parchment-grain relative overflow-hidden rounded-sm border border-gold/30 bg-gradient-to-br from-sepia/25 via-card/60 to-background p-4 md:p-8">
