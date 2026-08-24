@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Section, SectionTitle } from "./PageShell";
 import { CompassRose } from "./Atmosphere";
+import currentMap from "@/assets/atlantic-currents.jpg.asset.json";
 
 const STAGES = [
   { label: "Tyre", note: "Year 0 — the fleet sails" },
