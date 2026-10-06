@@ -26,9 +26,17 @@ export const Route = createFileRoute("/about-the-author")({
 });
 
 const paragraphs = [
-  "Placeholder biography  client to supply final copy. David Leroy Goble has spent decades in the quiet company of lexicons, current charts and place-name registers, following a pattern that most researchers step over on their way to somewhere else.",
-  "Placeholder biography  his work began with a single word that appeared in two languages separated by an ocean and three thousand years, and refused to be a coincidence. What followed was years of cross-referencing Hebrew roots against Siouan, Lakota and Dakota vocabularies and toponyms.",
-  "Placeholder biography  he writes for readers who want to see the evidence themselves: every comparison sourced, every chart credited, every claim laid open to examination. Deliverance is the result of that patience.",
+  "This work is dedicated to my dad who taught me one particular saying from the time I was a small child. Over and over again down through the years he would say the same words, and, over the years I learned those words by rote repetition. When I would ask him what they meant, he would say, “Please pass the butter” And then he would smile his enigmatic smile. I knew it did not mean that and we would laugh at the joke. Years later when I was in Rapid City I found a book store that had a Lakota to English dictionary and found his words in it.",
+
+  "Lila (very) washte (good) kola (friend), washte (good) wanich (none). — Clyde Everett Goble (1902 – 1961)",
+
+  "My life as an author began when I had finished my translations of the narratives of the Oglala Lakota holy man, George Sword and was in the process of learning the Hebrew language. It was at this point when I made, to me, the astounding discovery of what I came to think of the persistent preposition. I discovered that this Lakota word “el” that Sword used over and over again in his writings was also a common preposition in the Hebrew language as far back in time as the books of Moses.",
+
+  "This discovery prompted me to look for other words in Lakota that had syllabic matches in Hebrew. The ones that I found are in this book.",
+
+  "The answer as to how this might have happened came to me one day while reading the book of the prophet Ezekiel. Something about chapter twenty-seven and the destruction of the ship of Tarshish got me to thinking about what if those stranded on foreign shores, to survive, made their way inland and settled at the head waters of the Mississippi.",
+
+  "This chapter seemed to provide the perfect scenario to accomplish the diffusion of the Hebrew language on the North American continent. The Tutelo in Virginia and the Santee in South Carolina seem to me to be the logical and likely candidates for this role.",
 ];
 
 const milestones = [
@@ -47,36 +55,62 @@ function AboutAuthorPage() {
         tagline="A patient reader of old words, old charts, and the currents that carried them."
       />
 
-      <Section>
-        <div className="grid items-center gap-14 md:grid-cols-2">
-          <Reveal direction="right">
-            <div className="relative mx-auto w-full max-w-md">
-              <motion.div
-                className="absolute -inset-4 rounded-sm border border-gold/40"
-                initial={{ opacity: 0, scale: 1.08, rotate: -1.5 }}
-                whileInView={{ opacity: 1, scale: 1, rotate: -1.5 }}
-                viewport={{ once: true }}
-                transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-              />
-              <div className="absolute -inset-8 rounded-full bg-gold/10 blur-3xl" />
-              <img
-                src={author}
-                alt="Portrait of author David Leroy Goble outdoors among evergreens"
-                className="relative w-full rounded-sm object-cover shadow-[var(--shadow-deep)]"
-                loading="lazy"
-              />
-            </div>
-          </Reveal>
+      <Section className="overflow-hidden">
+  <div className="grid items-start gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
+    <Reveal direction="right">
+      <div className="relative mx-auto w-full max-w-md lg:sticky lg:top-24">
+        {/* Decorative frame */}
+        <motion.div
+          className="absolute -inset-4 rounded-sm border border-gold/30"
+          initial={{ opacity: 0, scale: 1.06, rotate: -2 }}
+          whileInView={{ opacity: 1, scale: 1, rotate: -1.5 }}
+          viewport={{ once: true }}
+          transition={{
+            duration: 1.1,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+        />
 
-          <StaggerGroup className="space-y-5">
-            {paragraphs.map((p, i) => (
-              <StaggerItem key={i}>
-                <p className="text-base leading-relaxed text-muted-foreground">{p}</p>
-              </StaggerItem>
-            ))}
-          </StaggerGroup>
+        {/* Soft glow */}
+        <div className="absolute -inset-10 rounded-full bg-gold/10 blur-3xl" />
+
+        {/* Image */}
+        <div className="relative overflow-hidden rounded-sm bg-card">
+          <img
+            src={author}
+            alt="Portrait of author David Leroy Goble outdoors among evergreens"
+            className="relative aspect-[4/5] w-full object-cover shadow-[var(--shadow-deep)]"
+            loading="lazy"
+          />
+
+          {/* Subtle image overlay */}
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
         </div>
-      </Section>
+
+        {/* Caption */}
+        <p className="mt-5 font-display text-[10px] uppercase tracking-[0.28em] text-gold/70">
+          David Leroy Goble
+        </p>
+      </div>
+    </Reveal>
+
+    <StaggerGroup className="max-w-2xl space-y-7">
+      {paragraphs.map((p, i) => (
+        <StaggerItem key={i}>
+          <p
+            className={`text-[15px] leading-[1.9] text-muted-foreground md:text-base ${
+              i === 0
+                ? "first-letter:font-display first-letter:text-4xl first-letter:text-gold first-letter:float-left first-letter:mr-1 first-letter:leading-none"
+                : ""
+            }`}
+          >
+            {p}
+          </p>
+        </StaggerItem>
+      ))}
+    </StaggerGroup>
+  </div>
+</Section>
 
       <Section className="border-y border-gold/20 bg-card/40">
         <div className="relative overflow-hidden">

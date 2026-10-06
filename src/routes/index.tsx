@@ -186,6 +186,7 @@ function AuthorTeaser() {
               transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
             />
             <div className="absolute -inset-8 rounded-full bg-gold/10 blur-3xl" />
+
             <img
               src={author}
               alt="Author David Leroy Goble"
@@ -197,16 +198,32 @@ function AuthorTeaser() {
 
         <div>
           <Reveal>
-            <p className="font-display text-[11px] uppercase tracking-[0.3em] text-gold">About the Author</p>
-            <h2 className="mt-3 text-3xl uppercase text-gold-foil md:text-4xl">David Leroy Goble</h2>
+            <p className="font-display text-[11px] uppercase tracking-[0.3em] text-gold">
+              About the Author
+            </p>
+
+            <h2 className="mt-3 text-3xl uppercase text-gold-foil md:text-4xl">
+              David Leroy Goble
+            </h2>
           </Reveal>
+
           <Reveal delay={0.12}>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Placeholder intro  client to supply final copy. A lifelong student of ancient languages and
-              older charts, David Leroy Goble spent years tracing a single unlikely correspondence between
-              Hebrew and Siouan speech until it became a map.
+              My life as an author began after completing my translations of
+              the narratives of the Oglala Lakota holy man, George Sword, while
+              I was learning the Hebrew language. It was then that I made what
+              I came to think of as the discovery of the persistent preposition:
+              the Lakota word “el,” used repeatedly by Sword, also appeared as
+              a common preposition in Hebrew dating back to the books of Moses.
+            </p>
+
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+              That discovery led me to explore other connections between Lakota
+              and Hebrew, and ultimately to investigate how such linguistic
+              parallels might have developed across North America.
             </p>
           </Reveal>
+
           <Reveal delay={0.2} className="mt-8">
             <Link to="/about-the-author">
               <GhostButton>Meet the Author</GhostButton>

@@ -21,10 +21,54 @@ export const BOOK = {
 };
 
 export const WORD_PAIRS = [
-  { hebrew: "מָיִם", translit: "mayim", meaning: "water", native: "mní", nativeLang: "Lakota", nativeMeaning: "water" },
-  { hebrew: "אוֹר", translit: "'ôr", meaning: "light", native: "aŋpétu", nativeLang: "Dakota", nativeMeaning: "daylight" },
-  { hebrew: "פְּלֵיטָה", translit: "pᵉlêyṭâh", meaning: "a remnant that escapes", native: "oíyokihe", nativeLang: "Lakota", nativeMeaning: "those who remain" },
-  { hebrew: "תַּרְשִׁישׁ", translit: "Taršîš", meaning: "far-sailing fleet", native: "wítaya", nativeLang: "Dakota", nativeMeaning: "gathered island people" },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "to",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "to",
+  },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "at",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "at",
+  },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "on",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "on",
+  },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "in",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "in",
+  },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "into",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "into",
+  },
+  {
+    hebrew: "אֶל",
+    translit: "ʼel",
+    meaning: "unto",
+    native: "el",
+    nativeLang: "Lakota",
+    nativeMeaning: "unto",
+  },
 ];
 
 export const REVIEWS = [
