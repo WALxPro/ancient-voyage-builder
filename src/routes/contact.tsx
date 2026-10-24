@@ -139,31 +139,38 @@ function ContactPage() {
             <div className="space-y-8">
               <div className="rounded-sm border border-gold/25 bg-card/40 p-7">
                 <Mail className="text-gold" size={22} />
-                <h3 className="mt-3 text-lg uppercase tracking-[0.1em] text-parchment">Direct Email</h3>
-                <a href="#author-email-placeholder" className="mt-2 block text-sm text-teal hover:underline">
-                  author@placeholder-email.com
+                <h3 className="mt-3 text-lg uppercase tracking-[0.1em] text-parchment">
+                  Direct Email
+                </h3>
+                <a
+                  href="mailto:thepersistentpreposition@outlook.com"
+                  className="mt-2 block break-all text-sm text-teal hover:underline"
+                >
+                  thepersistentpreposition@outlook.com
                 </a>
               </div>
+
               <div className="rounded-sm border border-gold/25 bg-card/40 p-7">
                 <Clock className="text-gold" size={22} />
-                <h3 className="mt-3 text-lg uppercase tracking-[0.1em] text-parchment">Response Time</h3>
+                <h3 className="mt-3 text-lg uppercase tracking-[0.1em] text-parchment">
+                  Response Time
+                </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Placeholder  most messages are answered within three to five days. Research questions with
-                  citations attached tend to get the longest replies.
+                  Most messages are answered within three to five days. Research questions with
+                  citations attached tend to receive the most detailed replies.
                 </p>
               </div>
               <div className="rounded-sm border border-gold/25 bg-card/40 p-7">
                 <h3 className="text-lg uppercase tracking-[0.1em] text-parchment">Elsewhere</h3>
                 <div className="mt-3 flex flex-wrap gap-3 text-sm">
-                  {["Facebook", "Instagram", "X / Twitter", "YouTube"].map((s) => (
-                    <a
-                      key={s}
-                      href={`#${s.toLowerCase().replace(/[^a-z]/g, "")}-url`}
-                      className="text-muted-foreground transition-colors hover:text-gold"
-                    >
-                      {s}
-                    </a>
-                  ))}
+                  <a
+                    href="https://www.facebook.com/people/The-Persistent-Preposition/61595322874462/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-muted-foreground transition-colors hover:text-gold"
+                  >
+                    Facebook
+                  </a>
                 </div>
               </div>
             </div>

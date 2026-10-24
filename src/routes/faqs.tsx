@@ -17,7 +17,10 @@ export const Route = createFileRoute("/faqs")({
           "Answers about Deliverance by David Leroy Goble: the Pᵉlêyṭâh Principle, sources, formats, where to buy, and author appearances.",
       },
       { property: "og:title", content: "FAQs  Deliverance: The Pᵉlêyṭâh Principle" },
-      { property: "og:description", content: "Common questions about the book and where to buy it." },
+      {
+        property: "og:description",
+        content: "Common questions about the book and where to buy it.",
+      },
     ],
   }),
   component: FaqPage,
@@ -31,7 +34,7 @@ function FaqPage() {
       <PageHero
         eyebrow="Questions"
         title="FAQs"
-        tagline="Placeholder question set  client to confirm the final list."
+        tagline="Find answers to common questions about the Pᵉlêyṭâh Principle, the research behind Deliverance, available formats, and how to contact the author."
       />
 
       <Section>
@@ -71,7 +74,9 @@ function FaqPage() {
                         transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
                         className="overflow-hidden"
                       >
-                        <p className="px-6 pb-6 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+                        <p className="px-6 pb-6 text-sm leading-relaxed text-muted-foreground">
+                          {f.a}
+                        </p>
                       </motion.div>
                     )}
                   </AnimatePresence>
@@ -82,7 +87,9 @@ function FaqPage() {
         </div>
 
         <Reveal className="mt-16 text-center" delay={0.1}>
-          <p className="mb-6 font-script text-2xl text-parchment/85">Still curious? Start with the book.</p>
+          <p className="mb-6 font-script text-2xl text-parchment/85">
+            Still curious? Start with the book.
+          </p>
           <BuyButton />
         </Reveal>
       </Section>

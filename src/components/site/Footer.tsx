@@ -5,10 +5,8 @@ import { NewsletterForm } from "./NewsletterForm";
 import { Facebook, Instagram, Youtube, Twitter } from "lucide-react";
 
 const socials = [
-  { Icon: Facebook, label: "Facebook", url: "#facebook-url" },
-  { Icon: Instagram, label: "Instagram", url: "#instagram-url" },
-  { Icon: Twitter, label: "X / Twitter", url: "#twitter-url" },
-  { Icon: Youtube, label: "YouTube", url: "#youtube-url" },
+  { Icon: Facebook, label: "Facebook", url: "https://www.facebook.com/people/The-Persistent-Preposition/61595322874462/" },
+
 ];
 
 export function Footer() {

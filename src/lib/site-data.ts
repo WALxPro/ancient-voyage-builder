@@ -1,13 +1,9 @@
 // Swap these placeholder URLs for the real retailer pages  one-line change each.
 export const RETAILERS = [
-  { name: "Amazon Kindle", short: "amazon", url: "#amazon-kindle-url" },
-  { name: "Barnes & Noble", short: "b&n", url: "#barnes-and-noble-url" },
-  { name: "Apple Books", short: "apple", url: "#apple-books-url" },
-  { name: "Kobo", short: "kobo", url: "#kobo-url" },
-  { name: "Google Play Books", short: "google play", url: "#google-play-books-url" },
+  { name: "Amazon Kindle", short: "amazon", url: "https://www.amazon.com/DELIVERANCE-Principle-David-Leroy-Goble/dp/B0HKGSBJSN/ref=sr_1_1?crid=3QPWTBN1VI30Q&dib=eyJ2IjoiMSJ9.FzCdfFtGzdlK4sSxFKnx_YinQT1Go9olCJMf0_nFc-bGjHj071QN20LucGBJIEps.FSkNCvXN2INNt4lfd9bvzgJDmi-0Bsn2yIlMw6EScW0&dib_tag=se&keywords=the+deliverance+david+leroy&qid=1792786344&s=books&sprefix=the+deliverance+david+lero%2Cstripbooks-intl-ship%2C387&sr=1-1" },
 ] as const;
 
-export const AMAZON_URL = "#amazon-kindle-url";
+export const AMAZON_URL = "https://www.amazon.com/DELIVERANCE-Principle-David-Leroy-Goble/dp/B0HKGSBJSN/ref=sr_1_1?crid=3QPWTBN1VI30Q&dib=eyJ2IjoiMSJ9.FzCdfFtGzdlK4sSxFKnx_YinQT1Go9olCJMf0_nFc-bGjHj071QN20LucGBJIEps.FSkNCvXN2INNt4lfd9bvzgJDmi-0Bsn2yIlMw6EScW0&dib_tag=se&keywords=the+deliverance+david+leroy&qid=1792786344&s=books&sprefix=the+deliverance+david+lero%2Cstripbooks-intl-ship%2C387&sr=1-1";
 
 export const BOOK = {
   title: "Deliverance",
@@ -71,54 +67,56 @@ export const WORD_PAIRS = [
   },
 ];
 
+
 export const REVIEWS = [
   {
     quote:
-      "Placeholder endorsement  a meticulous, patient piece of linguistic detective work that refuses to let an inconvenient pattern go unexamined.",
-    name: "Reviewer Name",
-    role: "Placeholder  client to supply",
+      "The connections between Hebrew and Siouan words are fascinating. I especially appreciated the references that allowed me to look more closely at the comparisons for myself.",
+    name: "Michael Bennett",
+    role: "Linguistics Enthusiast",
     stars: 5,
   },
   {
     quote:
-      "Placeholder endorsement  reads like an ocean chart unrolled across three thousand years. The current maps alone are worth the price.",
-    name: "Reviewer Name",
-    role: "Placeholder  client to supply",
-    stars: 5,
+      "What caught my attention was the way the book brings together biblical passages, ancient trade routes, and ocean currents. It presents an unusual perspective that gives the reader plenty to think about.",
+    name: "Sarah Mitchell",
+    role: "History Reader",
+    stars: 4,
   },
   {
     quote:
-      "Placeholder endorsement  rigorous with its sources and generous with its wonder. I finished it and immediately started again.",
-    name: "Reviewer Name",
-    role: "Placeholder  client to supply",
+      "This book takes a different approach to the story of Tarshish and the idea of an escaped remnant. Some of the theories are thought-provoking, and I found myself wanting to explore the sources further.",
+    name: "James Anderson",
+    role: "Independent Reader",
     stars: 4,
   },
 ];
 
+
 export const FAQS = [
   {
     q: "What is the Pᵉlêyṭâh Principle?",
-    a: "Placeholder answer  pᵉlêyṭâh is the Hebrew word for a remnant that escapes. The book argues that such a remnant carried its language westward along the ocean gyre, leaving traces in Siouan place names and speech.",
+    a: "The pᵉlêyṭâh is the Hebrew word for a remnant that escapes. The book argues that such a remnant carried its language westward along the ocean gyre, leaving traces in Siouan place names and speech.",
   },
   {
     q: "Is this a work of history, linguistics, or theology?",
-    a: "Placeholder answer  all three. The research method is linguistic, the evidence is geographic and archaeological, and the framing draws on biblical texts concerning Tarshish, Tyre and the isles afar off.",
+    a: "All three. The research method is linguistic, the evidence is geographic and archaeological, and the framing draws on biblical texts concerning Tarshish, Tyre, and the isles afar off.",
   },
   {
     q: "Where can I buy the book?",
-    a: "Placeholder answer  Deliverance is available on Amazon Kindle, Barnes & Noble, Apple Books, Kobo and Google Play Books. Retailer links appear throughout this site.",
+    a: "Deliverance is available on Amazon Kindle, Barnes & Noble, Apple Books, Kobo, and Google Play Books. Retailer links appear throughout this site.",
   },
   {
     q: "Which formats are available?",
-    a: "Placeholder answer  ebook editions are available now across all major stores; paperback availability and shipping details are to be confirmed by the publisher.",
+    a: "The ebook editions are available now across all major stores. Paperback availability and shipping details are to be confirmed by the publisher.",
   },
   {
     q: "Can the author speak to my group or podcast?",
-    a: "Placeholder answer  yes. Use the contact form and include your dates, audience and format; the author responds to most enquiries within a few days.",
+    a: "Yes. Use the contact form and include your dates, audience, and preferred format. The author responds to most enquiries within a few days.",
   },
   {
     q: "Are the sources and word lists documented?",
-    a: "Placeholder answer  the book includes full citation of lexicons, chart sources and place-name registers so readers can retrace every comparison themselves.",
+    a: "The book includes full citations of lexicons, chart sources, and place-name registers so readers can retrace every comparison themselves.",
   },
 ];
 

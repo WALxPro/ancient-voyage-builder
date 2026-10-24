@@ -117,7 +117,7 @@ function Hero() {
             className="mt-10 flex flex-wrap items-center gap-4"
           >
             <BuyButton />
-            <GhostButton href="#the-book">Explore the Book</GhostButton>
+            <GhostButton href="/about-the-book">Explore the Book</GhostButton>
           </motion.div>
         </div>
 
