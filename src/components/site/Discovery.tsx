@@ -96,9 +96,9 @@ function WordCard({ pair }: { pair: (typeof WORD_PAIRS)[number] }) {
             {pair.hebrew}
           </p>
 
-          <p className="mt-4 font-display text-sm uppercase tracking-[0.2em] text-gold">
-            {pair.translit}
-          </p>
+       <p className="mt-4 font-serif text-sm tracking-[0.2em] lowercase text-gold">
+  {pair.translit.toLowerCase()}
+</p>
 
           <p className="mt-2 text-base text-muted-foreground">
             {pair.meaning}

@@ -414,7 +414,7 @@ function AboutBookPage() {
                   }`}
                 >
                   <td className="p-4 align-top">
-                    <p className="font-display text-base text-parchment">
+                    <p className="font-serif text-base text-parchment">
                       {pair.hebrew}
                     </p>
                     <p className="mt-1 text-sm text-muted-foreground">
@@ -426,7 +426,7 @@ function AboutBookPage() {
                   </td>
 
                   <td className="p-4 align-top">
-                    <p className="font-display text-base text-parchment">
+                    <p className="font-serif text-base text-parchment">
                       {pair.siouan}
                     </p>
                     <p className="mt-1 text-sm text-muted-foreground">
