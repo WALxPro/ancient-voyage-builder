@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { NAV, RETAILERS } from "@/lib/site-data";
+import { NAV } from "@/lib/site-data";
 import { CurrentLines, DustMotes } from "./Atmosphere";
 import { NewsletterForm } from "./NewsletterForm";
 import { Facebook, Instagram, Youtube, Twitter } from "lucide-react";
@@ -8,6 +8,11 @@ const socials = [
   { Icon: Facebook, label: "Facebook", url: "https://www.facebook.com/people/The-Persistent-Preposition/61595322874462/" },
 
 ];
+
+ const RETAILERS = [
+  { name: "Amazon Kindle", short: "amazon", url: "https://www.amazon.com/DELIVERANCE-Principle-David-Leroy-Goble/dp/B0HKGSBJSN/ref=sr_1_1?crid=3QPWTBN1VI30Q&dib=eyJ2IjoiMSJ9.FzCdfFtGzdlK4sSxFKnx_YinQT1Go9olCJMf0_nFc-bGjHj071QN20LucGBJIEps.FSkNCvXN2INNt4lfd9bvzgJDmi-0Bsn2yIlMw6EScW0&dib_tag=se&keywords=the+deliverance+david+leroy&qid=1792786344&s=books&sprefix=the+deliverance+david+lero%2Cstripbooks-intl-ship%2C387&sr=1-1" },
+ 
+] 
 
 export function Footer() {
   return (

@@ -1,7 +1,7 @@
 import { RETAILERS } from "@/lib/site-data";
 
 export function RetailerMarquee() {
-  const items = [...RETAILERS, ...RETAILERS];
+  const items = [...RETAILERS, ...RETAILERS , ...RETAILERS , ...RETAILERS];
   return (
     <section className="relative overflow-hidden border-y border-gold/20 bg-card/40 py-6">
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-background to-transparent" />
